@@ -1,0 +1,321 @@
+/**
+ * BxSlider v4.1.2 - Fully loaded, responsive content slider
+ * http://bxslider.com
+ *
+ * Written by: Steven Wanderski, 2014
+ * http://stevenwanderski.com
+ * (while drinking Belgian ales and listening to jazz)
+ *
+ * CEO and founder of bxCreative, LTD
+ * http://bxcreative.com
+ */
+
+
+/** RESET AND LAYOUT
+===================================*/
+
+.bx-wrapper {
+	position: relative;
+	margin: 0 auto 60px;
+	padding: 0;
+	*zoom: 1;
+}
+
+.bx-wrapper img {
+	max-width: 100%;
+	display: block;
+}
+
+/** THEME
+===================================*/
+
+.bx-wrapper .bx-viewport {
+	/*fix other elements on the page moving (on Chrome)*/
+	-webkit-transform: translatez(0);
+	-moz-transform: translatez(0);
+    	-ms-transform: translatez(0);
+    	-o-transform: translatez(0);
+    	transform: translatez(0);
+}
+
+.bx-wrapper .bx-pager,
+.bx-wrapper .bx-controls-auto {
+	position: absolute;
+	bottom: -30px;
+	width: 100%;
+}
+
+/* LOADER */
+
+.bx-wrapper .bx-loading {
+	min-height: 50px;
+	background: url("images/bx_loader.gif") center center no-repeat #fff;
+	height: 100%;
+	width: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 2000;
+}
+
+/* PAGER */
+
+.bx-wrapper .bx-pager {
+	text-align: center;
+	font-size: .85em;
+	font-family: Arial;
+	font-weight: bold;
+	color: #666;
+	padding-top: 20px;
+}
+
+.bx-wrapper .bx-pager .bx-pager-item,
+.bx-wrapper .bx-controls-auto .bx-controls-auto-item {
+	display: inline-block;
+	*zoom: 1;
+	*display: inline;
+}
+
+.bx-wrapper .bx-pager.bx-default-pager a {
+	background: #666;
+	text-indent: -9999px;
+	display: block;
+	width: 10px;
+	height: 10px;
+	margin: 0 5px;
+	outline: 0;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border-radius: 5px;
+}
+
+.bx-wrapper .bx-pager.bx-default-pager a:hover,
+.bx-wrapper .bx-pager.bx-default-pager a.active {
+	background: #000;
+}
+
+/* DIRECTION CONTROLS (NEXT / PREV) */
+
+.bx-wrapper .bx-prev {
+	left: -32px;
+	background: url("images/arr-prev.png") no-repeat center;
+}
+
+.bx-wrapper .bx-next {
+	right: -32px;
+	background: url("images/arr-next.png") no-repeat center;
+}
+
+.bx-wrapper .bx-prev:hover {
+	background: url("images/arr-prev-active.png") no-repeat center;
+}
+
+.bx-wrapper .bx-next:hover {
+	background: url("images/arr-next-active.png") no-repeat center;
+}
+
+
+
+.images .bx-wrapper .bx-controls-direction a {
+	top: 16%;
+}
+
+.images .bx-wrapper .bx-prev {
+	left: -32px;
+	background: url("images/arr-prev.png") no-repeat center;
+	background-size: 25px;
+}
+
+.images .bx-wrapper .bx-next {
+	right: -32px;
+	background: url("images/arr-next.png") no-repeat center;
+	background-size: 25px;
+}
+
+.images .bx-wrapper .bx-prev:hover {
+	background: url("images/arr-prev-active.png") no-repeat center;
+	background-size: 25px;
+}
+
+.images .bx-wrapper .bx-next:hover {
+	background: url("images/arr-next-active.png") no-repeat center;
+	background-size: 25px;
+}
+
+
+.slid .bx-wrapper .bx-controls-direction a {
+	top: 16%;
+}
+
+.slid .bx-wrapper .bx-prev {
+	left: -42px;
+	background: url("images/arr-prev.png") no-repeat center;
+	background-size: 25px;
+}
+
+.slid .bx-wrapper .bx-next {
+	right: -42px;
+	background: url("images/arr-next.png") no-repeat center;
+	background-size: 25px;
+}
+
+.slid .bx-wrapper .bx-prev:hover {
+	background: url("images/arr-prev-active.png") no-repeat center;
+	background-size: 25px;
+}
+
+.slid .bx-wrapper .bx-next:hover {
+	background: url("images/arr-next-active.png") no-repeat center;
+	background-size: 25px;
+}
+
+.slid .bx-wrapper:nth-child(2) {
+}
+.slid .bx-wrapper:nth-child(3) {
+	/*margin: -50px auto 0 !important;*/
+	text-align: center !important;
+	background: #FFFFFF;
+	padding: 5px;
+}
+
+
+
+
+
+
+
+.bx-wrapper .bx-controls-direction a {
+	position: absolute;
+	top: 46%;
+	margin-top: -16px;
+	outline: 0;
+	width: 64px;
+	height: 64px;
+	text-indent: -9999px;
+	z-index: 9999;
+}
+
+.bx-wrapper .bx-controls-direction a.disabled {
+	display: none;
+}
+
+/* AUTO CONTROLS (START / STOP) */
+
+.bx-wrapper .bx-controls-auto {
+	text-align: center;
+}
+
+.bx-wrapper .bx-controls-auto .bx-start {
+	display: block;
+	text-indent: -9999px;
+	width: 10px;
+	height: 11px;
+	outline: 0;
+	background: url("images/controls.png") -86px -11px no-repeat;
+	margin: 0 3px;
+}
+
+.bx-wrapper .bx-controls-auto .bx-start:hover,
+.bx-wrapper .bx-controls-auto .bx-start.active {
+	background-position: -86px 0;
+}
+
+.bx-wrapper .bx-controls-auto .bx-stop {
+	display: block;
+	text-indent: -9999px;
+	width: 9px;
+	height: 11px;
+	outline: 0;
+	background: url("images/controls.png") -86px -44px no-repeat;
+	margin: 0 3px;
+}
+
+.bx-wrapper .bx-controls-auto .bx-stop:hover,
+.bx-wrapper .bx-controls-auto .bx-stop.active {
+	background-position: -86px -33px;
+}
+
+/* PAGER WITH AUTO-CONTROLS HYBRID LAYOUT */
+
+.bx-wrapper .bx-controls.bx-has-controls-auto.bx-has-pager .bx-pager {
+	text-align: left;
+	width: 80%;
+}
+
+.bx-wrapper .bx-controls.bx-has-controls-auto.bx-has-pager .bx-controls-auto {
+	right: 0;
+	width: 35px;
+}
+
+/* IMAGE CAPTIONS */
+
+.bx-wrapper .bx-caption {
+	position: absolute;
+	bottom: 26px;
+	left: 0;
+	background: #666\9;
+	background: rgba(0,0,0, 0.6);
+	/*background: rgba(236,236,236,0.1);*/
+	padding: 19px 0 16px;
+	width: 100%;
+}
+
+.bx-wrapper .bx-caption span {
+	color: #fff;
+	font-family: Arial;
+	display: block;
+	font-size: 27px;
+	line-height: 27px;
+	padding: 10px;
+	text-align: center;
+	text-shadow: 1px 1px 4px #000000;
+}
+
+
+.bxslider li {
+	position: relative;
+}
+
+.bxslider li .slide-descr {
+	position: absolute;
+	left: 50px;
+	bottom: 15px;
+	z-index: 20;
+	max-width: 400px;
+	/*height: 100px;*/
+	max-height: 280px;
+	line-height: 17px;
+	font-size: 14px;
+	background: #FFFFFF;
+	background: rgba(255,255,255,0.92);
+	color: black;
+	overflow: hidden;
+	box-sizing: border-box;
+	padding: 10px 20px;
+}
+
+.bxslider li h2 {
+	line-height: 28px;
+	font-size: 22px;
+	font-weight: 800;
+	color: #015DA0;
+	padding: 0 0 5px;
+}
+
+.bxslider li p {
+	text-align: justify;
+	font-size: 13px;
+	color: #17345D;
+}
+
+.btn-3 {
+	background: #C91015;
+	background: -webkit-linear-gradient(#C91015, #FF0008);
+	background: -o-linear-gradient(#C91015, #FF0008);
+	background: -moz-linear-gradient(#C91015, #FF0008);
+	background: linear-gradient(#C91015, #FF0008);
+	color: #FFFFFF;
+	display: block;
+	max-width: 150px;
+	margin: 5px 0 0 auto;
+}

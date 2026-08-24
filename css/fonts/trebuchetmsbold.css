@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'TrebuchetMSBold';
+    src: url('trebuchetmsbold.eot');
+    src: url('trebuchetmsbold.eot') format('embedded-opentype'),
+         url('trebuchetmsbold.woff2') format('woff2'),
+         url('trebuchetmsbold.woff') format('woff'),
+         url('trebuchetmsbold.ttf') format('truetype'),
+         url('trebuchetmsbold.svg#TrebuchetMSBold') format('svg');
+}

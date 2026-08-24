@@ -1,0 +1,106 @@
+<?php
+/**
+ * Single Product tabs
+ *
+ * @author 		WooThemes
+ * @package 	WooCommerce/Templates
+ * @version     2.0.0
+ */
+
+if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+
+/**
+ * Filter tabs and allow third parties to add their own
+ *
+ * Each tab is an array containing title, callback and priority.
+ * @see woocommerce_default_product_tabs()
+ */
+$tabs = apply_filters( 'woocommerce_product_tabs', array() );
+$tabs=array();?>
+
+
+
+    <ul class="anchor">
+
+        <?php
+
+        for ($x=1; $x<=5; $x++){
+            if(get_field('tab_title'.$x)){
+                $cust_tabs[]['title']= '<li><a href="#tab_cus'.$x.'" class="scrollto">' . get_field('tab_title'.$x) . '</a></li>';
+                $cust_tabs[]['tab_content']= '<div id="tab_cus'.$x.'" class="tab-pane">' . get_field('tab_content'.$x) . '</div>';
+
+            }
+        }
+        ?>
+
+        <?php
+
+        $n=1;
+        $n2=count($tabs);
+        foreach ( $tabs as $key => $tab ) {
+            if($key!='reviews'){?>
+
+            <li <?php if($n==1){echo'class="active"';}?>>
+                <a href="#tab_<?php echo $key ?>" class="scrollto"><?php echo apply_filters( 'woocommerce_product_' . $key . '_tab_title', $tab['title'], $key ) ?></a>
+            </li>
+
+            <?php
+            $n=$n+1;
+            }
+        }
+    if (is_array($cust_tabs))
+    {
+        foreach ($cust_tabs as $tab){
+            if(isset($tab  ['title'])){
+                echo $tab['title'];
+            }
+        }
+    }
+        ?>
+
+
+
+    </ul>
+    <div class="tab-content">
+        <?php
+        $n=1;
+        $n2=count($tabs);
+        foreach ( $tabs as $key => $tab ){
+            if($key!='reviews'){?>
+            <div id="tab_<?php echo $key ?>" class="tab-pane <?php if($n==1){echo'active';}?>" id="tab-<?php echo $key ?>">
+                <?php call_user_func( $tab['callback'], $key, $tab ) ?>
+            </div>
+
+            <?php
+            $n=$n+1;
+            }
+        }
+        if (is_array($cust_tabs))
+        {
+        foreach ($cust_tabs as $tab){
+            if(isset($tab  ['tab_content'])){
+                echo $tab['tab_content'];
+                echo '<a href="#container" class="scrollto" title="back to top" alt="back to top">to top</a>';
+            }
+        }
+        }
+        ?>
+    </div>
+
+
+<div class="product_meta">
+
+    <?php
+    global $product;
+
+    $categ= $product->get_categories( ', ', '<span class="posted_in">' . _n( '<b>Category:</b>', '<b>Categories:</b>', $cat_count, 'woocommerce' ) . ' ', '.</span>' );
+    echo $categ=str_replace(', ',' | ',$categ);
+    ?>
+
+   <br> <?php $tags= $product->get_tags( ', ', '<span class="tagged_as">' . _n( '<b>Tag:</b>', '<b>Tags:</b>', $tag_count, 'woocommerce' ) . ' ', '.</span>' );
+    echo $tags=str_replace(', ',' | ',$tags);
+    ?>
+
+
+
+</div>

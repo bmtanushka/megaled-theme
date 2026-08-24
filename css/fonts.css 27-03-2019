@@ -1,0 +1,153 @@
+@font-face {
+	font-family: 'Ubuntu';
+	src: url('fonts/ubuntu/ubuntu-r.eot');
+	src: url('fonts/ubuntu/ubuntu-r.eot') format('embedded-opentype'),
+		 url('fonts/ubuntu/ubuntu-r.woff2') format('woff2'),
+		 url('fonts/ubuntu/ubuntu-r.woff') format('woff'),
+		 url('fonts/ubuntu/ubuntu-r.ttf') format('truetype'),
+		 url('fonts/ubuntu/ubuntu-r.svg#Ubuntu') format('svg');
+	font-style: normal;
+	font-weight: 400;
+}
+
+@font-face {
+	font-family: 'Ubuntu';
+	src: url('fonts/ubuntu/ubuntu-b.eot');
+	src: url('fonts/ubuntu/ubuntu-b.eot') format('embedded-opentype'),
+		 url('fonts/ubuntu/ubuntu-b.woff2') format('woff2'),
+		 url('fonts/ubuntu/ubuntu-b.woff') format('woff'),
+		 url('fonts/ubuntu/ubuntu-b.ttf') format('truetype'),
+		 url('fonts/ubuntu/ubuntu-b.svg#Ubuntu') format('svg');
+	font-style: normal;
+	font-weight: 800;
+}
+
+@font-face {
+	font-family: 'Cuprum';
+	src: url('fonts/cuprum-regular.eot');
+	src: url('fonts/cuprum-regular.eot') format('embedded-opentype'),
+		 url('fonts/cuprum-regular.woff2') format('woff2'),
+		 url('fonts/cuprum-regular.woff') format('woff'),
+		 url('fonts/cuprum-regular.ttf') format('truetype'),
+		 url('fonts/cuprum-regular.svg#Cuprum') format('svg');
+	font-style: normal;
+	font-weight: normal;
+}
+
+@font-face {
+	font-family: 'Cuprum';
+	src: url('fonts/cuprum-bold.eot');
+	src: url('fonts/cuprum-bold.eot') format('embedded-opentype'),
+		 url('fonts/cuprum-bold.woff2') format('woff2'),
+		 url('fonts/cuprum-bold.woff') format('woff'),
+		 url('fonts/cuprum-bold.ttf') format('truetype'),
+		 url('fonts/cuprum-bold.svg#Cuprum') format('svg');
+	font-style: normal;
+	font-weight: bold;
+}
+
+@font-face {
+	font-family: 'Calibri';
+	src: url('fonts/calibri.eot');
+	src: url('fonts/calibri.eot') format('embedded-opentype'),
+		 url('fonts/calibri.woff') format('woff'),
+		 url('fonts/calibri.ttf') format('truetype'),
+		 url('fonts/calibri.svg#Calibri') format('svg');
+	font-style: normal;
+	font-weight: normal;
+}
+
+@font-face {
+	font-family: 'Calibri';
+	src: url('fonts/calibribold.eot');
+	src: url('calibribold.eot') format('embedded-opentype'),
+		 url('fonts/calibribold.woff2') format('woff2'),
+		 url('fonts/calibribold.woff') format('woff'),
+		 url('fonts/calibribold.ttf') format('truetype'),
+		 url('fonts/calibribold.svg#Calibri') format('svg');
+	font-style: normal;
+	font-weight: bold;
+}
+
+@font-face {
+    font-family: 'TrebuchetMSBold';
+    src: url('fonts/trebuchetmsbold.eot');
+    src: url('fonts/trebuchetmsbold.eot') format('embedded-opentype'),
+         url('fonts/trebuchetmsbold.woff2') format('woff2'),
+         url('fonts/trebuchetmsbold.woff') format('woff'),
+         url('fonts/trebuchetmsbold.ttf') format('truetype'),
+         url('fonts/trebuchetmsbold.svg') format('svg');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('fonts/RobotoRegular.eot');
+    src: url('fonts/RobotoRegular.eot') format('embedded-opentype'),
+         url('fonts/RobotoRegular.woff2') format('woff2'),
+         url('fonts/RobotoRegular.woff') format('woff'),
+         url('fonts/RobotoRegular.ttf') format('truetype'),
+         url('fonts/RobotoRegular.svg#Roboto') format('svg');
+	font-style: normal;
+	font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('fonts/RobotoBold.eot');
+    src: url('fonts/RobotoBold.eot') format('embedded-opentype'),
+         url('fonts/RobotoBold.woff2') format('woff2'),
+         url('fonts/RobotoBold.woff') format('woff'),
+         url('fonts/RobotoBold.ttf') format('truetype'),
+         url('fonts/RobotoBold.svg#Roboto') format('svg');
+	font-style: normal;
+	font-weight: 800;
+}
+
+@font-face {
+    font-family: 'OpenSans';
+    src: url('fonts/OpenSans/opensans-light.eot');
+    src: url('fonts/OpenSans/opensans-light.eot') format('embedded-opentype'),
+         url('fonts/OpenSans/opensans-light.woff2') format('woff2'),
+         url('fonts/OpenSans/opensans-light.woff') format('woff'),
+         url('fonts/OpenSans/opensans-light.ttf') format('truetype'),
+         url('fonts/OpenSans/opensans-light.svg#OpenSans') format('svg');
+	font-style: normal;
+	font-weight: 100;
+}
+
+@font-face {
+	font-family: 'OpenSans';
+	src: url('fonts/OpenSans/opensans-regular.eot');
+	src: url('fonts/OpenSans/opensans-regular.eot') format('embedded-opentype'),
+		 url('fonts/OpenSans/opensans-regular.woff2') format('woff2'),
+		 url('fonts/OpenSans/opensans-regular.woff') format('woff'),
+		 url('fonts/OpenSans/opensans-regular.ttf') format('truetype'),
+		 url('fonts/OpenSans/opensans-regular.svg#OpenSans') format('svg');
+	font-style: normal;
+	font-weight: 400;
+}
+
+@font-face {
+    font-family: 'OpenSans';
+    src: url('fonts/OpenSans/opensans-semibold.eot');
+    src: url('fonts/OpenSans/opensans-semibold.eot') format('embedded-opentype'),
+         url('fonts/OpenSans/opensans-semibold.woff2') format('woff2'),
+         url('fonts/OpenSans/opensans-semibold.woff') format('woff'),
+         url('fonts/OpenSans/opensans-semibold.ttf') format('truetype'),
+         url('fonts/OpenSans/opensans-semibold.svg#OpenSans') format('svg');
+	font-style: normal;
+	font-weight: 600;
+}
+
+
+@font-face {
+	font-family: 'OpenSans';
+	src: url('fonts/OpenSans/opensans-bold.eot');
+	src: url('fonts/OpenSans/opensans-bold.eot') format('embedded-opentype'),
+		 url('fonts/OpenSans/opensans-bold.woff2') format('woff2'),
+		 url('fonts/OpenSans/opensans-bold.woff') format('woff'),
+		 url('fonts/OpenSans/opensans-bold.ttf') format('truetype'),
+		 url('fonts/OpenSans/opensans-bold.svg#OpenSans') format('svg');
+	font-style: normal;
+	font-weight: 700;
+}
